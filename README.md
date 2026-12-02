@@ -38,7 +38,7 @@ Total: **4,941** lines of code across **58** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 231 · **Forks**: 16 · **Open issues**: 4 · **Contributors**: 3
+- **Stars**: 232 · **Forks**: 16 · **Open issues**: 4 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **4,941** lines of code across **58** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-01 | 2 | 5 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-01 | 4 | 9 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-03 | 5 | 14 | 0 | 0 | 0 | 20 |
-| 360d | 2025-12-05 | 5 | 15 | 0 | 0 | 0 | 33 |
-| last720d | 2024-12-10 | 8 | 18 | 0 | 4 | 0 | 162 |
+| 30d | 2026-11-02 | 1 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-03 | 2 | 5 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-03 | 4 | 9 | 0 | 0 | 0 | 10 |
+| last180d | 2026-06-05 | 5 | 14 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-07 | 5 | 15 | 0 | 0 | 0 | 33 |
+| last720d | 2024-12-12 | 8 | 18 | 0 | 4 | 0 | 162 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmuxwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:51:59Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:50:02Z._
