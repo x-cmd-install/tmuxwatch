@@ -42,18 +42,18 @@ Total: **4,941** lines of code across **58** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 18 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 162
+- **Releases**: 8 · **Merged PRs**: 18 · **Open PRs**: 2 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 162
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-09 | 2 | 5 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-09 | 4 | 8 | 0 | 0 | 0 | 8 |
-| last180d | 2026-06-11 | 5 | 14 | 0 | 0 | 0 | 17 |
-| 360d | 2025-12-13 | 5 | 15 | 0 | 0 | 0 | 33 |
-| last720d | 2024-12-18 | 8 | 18 | 0 | 4 | 0 | 162 |
+| 30d | 2026-11-09 | 1 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-10 | 2 | 5 | 2 | 0 | 0 | 5 |
+| 90d | 2026-09-10 | 4 | 8 | 2 | 0 | 0 | 8 |
+| last180d | 2026-06-12 | 4 | 14 | 2 | 0 | 0 | 17 |
+| 360d | 2025-12-14 | 5 | 15 | 2 | 0 | 0 | 33 |
+| last720d | 2024-12-19 | 8 | 18 | 2 | 4 | 0 | 162 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmuxwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:16:32Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:02:04Z._
