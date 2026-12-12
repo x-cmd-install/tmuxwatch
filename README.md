@@ -14,11 +14,11 @@ x install tmuxwatch
 
 ## Code insight
 
-Total: **4,941** lines of code across **58** files in the top 5 languages.
+Total: **5,005** lines of code across **58** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,661 | 244 | 585 | 49 |
+| Go | 4,725 | 247 | 589 | 49 |
 | Sh | 99 | 5 | 25 | 4 |
 | Nix | 64 | 0 | 11 | 1 |
 | Python | 54 | 2 | 14 | 2 |
@@ -33,27 +33,27 @@ Total: **4,941** lines of code across **58** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.3` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 232 · **Forks**: 16 · **Open issues**: 4 · **Contributors**: 3
+- **Stars**: 233 · **Forks**: 16 · **Open issues**: 4 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 18 · **Open PRs**: 2 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 162
+- **Releases**: 8 · **Merged PRs**: 19 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 163
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 2 | 5 | 2 | 0 | 0 | 5 |
-| 90d | 2026-09-12 | 4 | 8 | 2 | 0 | 0 | 8 |
-| last180d | 2026-06-14 | 4 | 14 | 2 | 0 | 0 | 17 |
-| 360d | 2025-12-16 | 5 | 15 | 2 | 0 | 0 | 33 |
-| last720d | 2024-12-21 | 8 | 18 | 2 | 4 | 0 | 162 |
+| 30d | 2026-11-12 | 1 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-13 | 2 | 6 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-13 | 4 | 9 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-15 | 4 | 15 | 0 | 0 | 0 | 18 |
+| 360d | 2025-12-17 | 5 | 16 | 0 | 0 | 0 | 34 |
+| last720d | 2024-12-22 | 8 | 19 | 0 | 4 | 0 | 163 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmuxwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:53:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:34:50Z._
