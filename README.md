@@ -48,12 +48,12 @@ Total: **4,678** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 7 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-24 | 4 | 9 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-24 | 4 | 12 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-26 | 6 | 21 | 0 | 0 | 0 | 23 |
-| 360d | 2025-12-28 | 7 | 22 | 0 | 0 | 0 | 37 |
-| last720d | 2025-01-02 | 10 | 25 | 0 | 4 | 0 | 169 |
+| 30d | 2026-11-24 | 2 | 7 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-25 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-25 | 4 | 12 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-27 | 6 | 21 | 0 | 0 | 0 | 23 |
+| 360d | 2025-12-29 | 7 | 22 | 0 | 0 | 0 | 37 |
+| last720d | 2025-01-03 | 10 | 25 | 0 | 4 | 0 | 169 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for tmuxwatch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:05:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:49:58Z._
