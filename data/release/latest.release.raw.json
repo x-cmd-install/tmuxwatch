@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1709593,
       "digest": "sha256:5fd2fce6bbb4e73ec0ae7d7935736021e90519a211b4815f120e992edad49f86",
-      "download_count": 37,
+      "download_count": 39,
       "created_at": "2026-12-22T22:48:52Z",
       "updated_at": "2026-12-22T22:48:55Z",
       "browser_download_url": "https://github.com/steipete/tmuxwatch/releases/download/v0.10.5/tmuxwatch_0.10.5_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1860740,
       "digest": "sha256:5f41fe345beb3a07fa56207d97a61769cc19749fc50fc02c6b7f83c9fa158e94",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-22T22:48:56Z",
       "updated_at": "2026-12-22T22:48:56Z",
       "browser_download_url": "https://github.com/steipete/tmuxwatch/releases/download/v0.10.5/tmuxwatch_0.10.5_linux_amd64.tar.gz"
